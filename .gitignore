@@ -1,1 +1,5 @@
-*.env\n*.secret\n*.key
+*.env
+*.secret
+*.key
+
+logs/2026-02-28 - Scraping Pipeline Monitoring Setup.md

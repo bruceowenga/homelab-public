@@ -10,7 +10,8 @@ The goal is to document the decisions and commands that actually worked, so both
 
 ## Stack
 
-- **OS:** Ubuntu Linux
+- **OS:** Ubuntu 24.04.4 LTS x86_64
+- **Kernel:** 6.8.0-101-generic
 - **Workloads:** Docker containers behind Cloudflare Tunnels
 - **Metrics:** Prometheus + Grafana Alloy (remote-write)
 - **Dashboards:** Grafana
